@@ -1,0 +1,31 @@
+customer_id,name,phone_number,address,email,credit_score,annual_income
+1,Eric Gray,333-943-4145,"9700 Stafford Corner, Albany, NY 16685",david34@example.com,662,484600.0
+2,Ashley Zavala,724-842-8066,"406 Jeffrey Motorway, Bronx, NY 11760",gfisher@example.net,767,40600.0
+3,Andrew Wood,978-577-5608,"6048 Howard Centers, Buffalo, NY 19359",christinearellano@example.com,626,42300.0
+4,Emily Miller,382-746-6298,"2911 Schmitt Haven, Troy, NY 19722",ethompson@example.net,651,92600.0
+5,Christopher Morris,786-487-6419,"1349 Lowe Estates, Bronx, NY 16094",brandimiller@example.com,776,100800.0
+6,Kevin Rodriguez,834-322-9077,"7451 Ashley Ports, Ithaca, NY 13421",amber78@example.org,737,38000.0
+7,Michelle Poole,602-223-3663,"6276 Hernandez River, Buffalo, NY 17006",markthomas@example.net,757,61800.0
+8,Andrew Mccoy,702-397-1606,"8825 Sonia Expressway, Binghamton, NY 11506",zjohnson@example.org,679,175000.0
+9,Amy Duffy,741-865-3780,"7521 Terri Valley, Albany, NY 13118",wcurry@example.org,648,29300.0
+10,John Gonzalez,872-624-3704,"1639 Henry Camp, Niagara Falls, NY 12075",nsampson@example.org,697,102300.0
+11,Joshua Hess,990-770-1844,"3907 Angela Run, Ithaca, NY 14664",craig20@example.com,729,175000.0
+12,Stephanie Watts,545-775-9877,"5448 Douglas Mall, Ithaca, NY 16321",ojones@example.net,789,128700.0
+13,Raymond Hawkins,967-611-4335,"4459 Amy Manors, New York, NY 15602",serranodaniel@example.net,728,37700.0
+14,Jessica Martin,905-752-3910,"6924 Martin Points, Queens, NY 16479",morganhaley@example.org,815,122400.0
+15,Virginia Nelson,621-498-6237,"1020 Olivia Mountains, Troy, NY 16079",nicholas26@example.org,636,91900.0
+16,Tina Fisher,461-751-5555,"2629 Glen Mission, Utica, NY 10678",timothy88@example.org,691,72200.0
+17,Antonio Wu,484-779-8243,"8233 Baker Corners, Schenectady, NY 11971",rwaters@example.com,676,95400.0
+18,Robert Hill,405-570-3401,"9239 Carter Island, Troy, NY 10614",ethan06@example.net,593,20700.0
+19,Melissa Cruz,373-241-2970,"6484 Avila Glens, Schenectady, NY 14199",vanessa28@example.com,698,111200.0
+20,Randy Smith,244-817-2677,"2280 Christine Crest, Albany, NY 17490",greenmelissa@example.org,652,254800.0
+21,Curtis Cunningham,746-801-8144,"3511 Williams Valley, Rochester, NY 16593",whitewilliam@example.net,613,45400.0
+22,Melissa Jacobs,240-703-7472,"5110 Carter Common, Binghamton, NY 12564",cherryrhonda@example.org,711,101300.0
+23,Nicholas Harrison,241-523-8002,"2651 Derek Springs, Rochester, NY 15660",ashley00@example.net,780,48400.0
+24,Christopher Lewis,608-576-9163,"4030 Mark Dale, Cheektowaga, NY 10472",wgay@example.net,709,46400.0
+25,Mary Schmidt,667-203-7413,"7007 Amanda Walks, Buffalo, NY 17361",julieschaefer@example.com,839,360900.0
+26,James Schroeder,265-969-9429,"6399 Tanner Route, Schenectady, NY 14229",vasquezmichael@example.org,634,90200.0
+27,Andrew Fitzgerald,968-732-4417,"7754 Jason Lodge, Staten Island, NY 14190",lmorrow@example.com,644,70000.0
+28,Edward Cardenas,502-546-1364,"4401 Sanchez Island, Albany, NY 16788",kunderwood@example.com,707,87900.0
+29,Robin White,796-281-2331,"1038 Amanda Road, Staten Island, NY 11441",qzavala@example.com,752,66800.0
+30,James Brown,631-850-1112,"579 Stephen Alley, White Plains, NY 14489",fishermichael@example.net,802,210100.0

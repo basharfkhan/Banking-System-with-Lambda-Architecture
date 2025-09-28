@@ -1,0 +1,50 @@
+transaction_id,card_id,merchant_name,timestamp,amount,location,transaction_type,related_transaction_id,status,pending_balance
+20,41,Clark Group,4/1/25 4:11,384.42,"11 Baker Mountain, Yonkers, NY 15162",bill_payment,,approved,384.42
+21,24,Gallegos-Morgan,4/1/25 4:17,61.34,"1135 Phillips Springs, Schenectady, NY 13876",atm_withdrawal,,approved,61.34
+30,38,Reynolds-Chandler,4/1/25 6:16,165.67,"1622 Rodriguez Oval, Cheektowaga, NY 11680",bill_payment,,approved,165.67
+48,44,"Miller, Flores and Smith",4/1/25 9:03,274.85,"1485 Lawrence Wall, Bronx, NY 11876",bill_payment,,approved,274.85
+57,51,Bautista-Harris,4/1/25 10:03,-210.62,"1611 Janice Path, Rochester, NY 16424",refund,,approved,-210.62
+59,11,White PLC,4/1/25 10:20,338.58,"1817 Wesley Harbor, Sonyachester, MA 07919",bill_payment,,approved,338.58
+69,16,"Ball, Lopez and Pratt",4/1/25 12:02,-269.65,"1916 Bianca Point, Niagara Falls, NY 11008",refund,,approved,-269.65
+78,20,Bonilla and Sons,4/1/25 14:05,228.02,"1346 Jones Street, Cheektowaga, NY 13644",purchase,,approved,228.02
+81,9,Murphy PLC,4/1/25 14:41,138.98,"1806 Benjamin Flat, Josephshire, NJ 05715",atm_withdrawal,,approved,138.98
+91,29,"Nguyen, Mcknight and Scott",4/1/25 16:35,169.07,"1807 Valdez Rapid, Staten Island, NY 18520",purchase,,approved,169.07
+98,35,"Wagner, Stewart and Rice",4/1/25 17:36,383.96,"1177 Nixon Brook, Syracuse, NY 16353",p2p_transfer,,approved,383.96
+123,30,Wilson LLC,4/1/25 21:24,-233.84,"1514 Benjamin Vista, Cheektowaga, NY 18991",refund,,approved,-233.84
+130,4,Ford-Smith,4/1/25 23:02,239.0,"1089 Coleman Gardens, Kennethchester, NJ 06507",purchase,,approved,239.0
+142,7,Cannon Inc,4/2/25 4:21,218.94,"1666 King Stream, Niagara Falls, NY 11303",purchase,,approved,218.94
+146,40,Hansen Inc,4/2/25 5:07,428.86,"193 Raymond Glen, Staten Island, NY 12820",wire_transfer,,approved,428.86
+153,38,"Russell, Cantu and Carpenter",4/2/25 6:45,186.51,"1190 Welch Lane, Troy, NY 11296",p2p_transfer,,approved,352.18
+159,45,Oneal-Jones,4/2/25 7:14,348.8,"1294 Krystal Points, North Christopher, PA 16689",p2p_transfer,,approved,348.8
+160,10,Perez-Adams,4/2/25 7:16,40.34,"1473 Smith Drive, Lisaburgh, TX 77413",atm_withdrawal,,approved,40.34
+162,30,"Nelson, Martinez and Wiley",4/2/25 7:31,1376.25,"163 Brown Loop, Syracuse, NY 16125",atm_withdrawal,,approved,1142.41
+170,9,Martinez-Hicks,4/2/25 8:56,172.69,"1135 Denise Plain, Niagara Falls, NY 13787",p2p_transfer,,approved,311.67
+171,19,Smith PLC,4/2/25 9:09,261.46,"1119 Steven Plains, Lake Tonifort, CA 90289",bill_payment,,approved,261.46
+174,23,Pena Group,4/2/25 9:47,-288.73,"1843 Miller Knoll, Schenectady, NY 13780",refund,,approved,-288.73
+183,51,"Lewis, Rogers and Blair",4/2/25 11:12,108.08,"1607 Michele Corner, Troy, NY 15271",purchase,,approved,-102.54
+189,24,Schwartz PLC,4/2/25 12:25,178.65,"1168 Katherine Mission, White Plains, NY 13140",p2p_transfer,,approved,239.99
+191,50,Alvarez Inc,4/2/25 13:09,305.57,"1390 Wilson Ports, Niagara Falls, NY 12556",p2p_transfer,,approved,305.57
+195,51,Valdez PLC,4/2/25 13:49,-489.6,"107 Joseph Lights, Staten Island, NY 13546",refund,,approved,-592.14
+198,24,"Salazar, Williams and Clements",4/2/25 14:55,330.07,"1656 Ryan Harbors, Binghamton, NY 19500",wire_transfer,,approved,570.06
+203,34,Thomas-Pennington,4/2/25 15:38,48.95,"1978 Hall Forge, Syracuse, NY 11363",purchase,,approved,48.95
+208,50,"Owen, Barton and Guerrero",4/2/25 17:16,265.61,"129 Jeffery Oval, Brooklyn, NY 13162",purchase,,approved,571.18
+209,49,"Bell, Clark and Long",4/2/25 17:36,13.77,"1592 Townsend Glens, Schenectady, NY 14445",purchase,,approved,13.77
+211,13,"Walton, Huff and Sims",4/2/25 17:46,-493.76,"1881 Laurie Crossroad, Petershaven, MA 04554",refund,,approved,-493.76
+220,48,Morris-Brown,4/2/25 20:35,94.3,"1421 Hicks Light, Bronx, NY 17313",bill_payment,,approved,94.3
+226,15,Trevino-Colon,4/2/25 21:45,462.41,"1386 Mark Prairie, Buffalo, NY 11651",bill_payment,,approved,462.41
+240,20,Austin-Smith,4/3/25 3:20,23.77,"1852 Caleb Ford, South Marcia, FL 39943",atm_withdrawal,,approved,251.79
+251,26,"Larsen, Valencia and Hale",4/3/25 6:56,20.29,"1295 Johnson Alley, Staten Island, NY 10581",atm_withdrawal,,approved,20.29
+268,34,"Johnson, Webster and Krueger",4/3/25 11:52,248.65,"1527 Lawrence Prairie, Binghamton, NY 17632",p2p_transfer,,approved,297.6
+269,32,"Rios, Larsen and Palmer",4/3/25 13:25,975.3,"1742 Joseph Springs, Staten Island, NY 14211",atm_withdrawal,,approved,975.3
+281,12,"Alvarez, Nicholson and Duncan",4/3/25 17:55,498.58,"1915 Malik View, Albany, NY 14857",p2p_transfer,,approved,498.58
+305,33,Campbell-Hudson,4/3/25 23:46,-85.79,"1922 Johnson Place, Brooklyn, NY 18218",refund,,approved,-85.79
+307,34,Jackson Ltd,4/4/25 1:06,367.06,"1025 King Bypass, Bronx, NY 10910",bill_payment,,approved,664.66
+310,28,Atkinson Ltd,4/4/25 1:40,231.07,"1534 Christopher Gateway, Queens, NY 12356",bill_payment,,approved,231.07
+311,46,"Smith, Rowe and Nichols",4/4/25 1:42,5803.65,"13 Tom Row, Garcialand, NJ 02518",bill_payment,,approved,5803.65
+312,8,Carson-Warren,4/4/25 1:43,328.89,"1166 Timothy Club, Brooklyn, NY 19519",bill_payment,,approved,328.89
+313,11,"Fisher, Jones and Burgess",4/4/25 1:58,349.85,"1544 Amanda Row, Queens, NY 10012",p2p_transfer,,approved,688.43
+328,38,Clark Ltd,4/4/25 4:54,401.32,"1910 Teresa Garden, Binghamton, NY 11083",wire_transfer,,approved,753.5
+363,27,"Greene, Morrow and Robbins",4/4/25 12:57,295.06,"1776 Mary Grove, Binghamton, NY 16032",purchase,,approved,295.06
+372,35,"Randall, Anderson and Mckenzie",4/4/25 14:56,72.41,"1665 Lowe Place, Queens, NY 19350",atm_withdrawal,,approved,456.37
+388,20,Austin-Nguyen,4/4/25 19:11,367.16,"1898 Johns Valleys, Brooklyn, NY 13138",p2p_transfer,,approved,618.95
+403,48,Powers Group,4/4/25 23:53,444.64,"1905 Gillespie Springs, Rochester, NY 14378",wire_transfer,,approved,538.94
