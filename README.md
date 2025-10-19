@@ -1,5 +1,5 @@
 
-# Project 4 Banking System with Lambda Architecture
+# Banking System with Lambda Architecture
 
 ## 📊 Project Overview
 
