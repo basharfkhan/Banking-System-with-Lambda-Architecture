@@ -8,6 +8,8 @@ This project simulates a real-time credit card transaction processing system usi
 - A **Batch Layer** for processing and summarizing valid transactions
 - A **Serving Layer** that updates and queries the final processed data in MySQL
 
+![Lambda Architecture Model](lambda-architecture.png)
+
 The dataset is sourced from `dataset_23/` and includes:
 - `customers.csv`: Customer details with credit scores and addresses
 - `cards.csv`: Credit card limits for each user
